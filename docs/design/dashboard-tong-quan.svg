@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f5f7fb"/>
+  <rect width="1200" height="68" fill="#fff"/>
+  <text x="36" y="43" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#14253d">Đặt Phòng Họp</text>
+  <text x="270" y="42" font-family="Arial,sans-serif" font-size="15" fill="#59677b">Phòng họp</text>
+  <text x="395" y="42" font-family="Arial,sans-serif" font-size="15" fill="#59677b">Đặt phòng</text>
+  <rect x="512" y="17" width="105" height="35" rx="8" fill="#eef2ff"/>
+  <text x="534" y="40" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#315ce8">Tổng quan</text>
+  <text x="36" y="124" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#14253d">Tổng quan</text>
+  <text x="36" y="154" font-family="Arial,sans-serif" font-size="15" fill="#6a778b">Tình hình sử dụng phòng họp hôm nay</text>
+  <rect x="962" y="102" width="202" height="42" rx="9" fill="#fff" stroke="#dce2ed"/>
+  <text x="987" y="128" font-family="Arial,sans-serif" font-size="14" fill="#263951">Hôm nay · ngày hiện tại</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="36" y="184" width="266" height="112" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <text x="58" y="218" font-size="14" fill="#718096">Tổng số phòng</text><text x="58" y="264" font-size="34" font-weight="700" fill="#16263b">—</text>
+    <rect x="320" y="184" width="266" height="112" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <text x="342" y="218" font-size="14" fill="#718096">Lịch hôm nay</text><text x="342" y="264" font-size="34" font-weight="700" fill="#16263b">—</text>
+    <rect x="604" y="184" width="266" height="112" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <text x="626" y="218" font-size="14" fill="#718096">Đang diễn ra</text><text x="626" y="264" font-size="34" font-weight="700" fill="#16263b">—</text>
+    <rect x="888" y="184" width="276" height="112" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <text x="910" y="218" font-size="14" fill="#718096">Lịch trong 7 ngày</text><text x="910" y="264" font-size="34" font-weight="700" fill="#16263b">—</text>
+  </g>
+  <rect x="36" y="322" width="550" height="390" rx="12" fill="#fff" stroke="#e1e6ef"/>
+  <text x="60" y="360" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#182a42">Thời lượng đã đặt theo phòng</text>
+  <text x="60" y="385" font-family="Arial,sans-serif" font-size="13" fill="#7b8797">7 ngày tới · giờ đã được đặt</text>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#394b62">
+    <text x="60" y="436">Phòng Sen</text><rect x="185" y="418" width="315" height="15" rx="7" fill="#edf0f5"/><rect x="185" y="418" width="126" height="15" rx="7" fill="#4968ed"/><text x="520" y="431">— giờ</text>
+    <text x="60" y="492">Phòng Trúc</text><rect x="185" y="474" width="315" height="15" rx="7" fill="#edf0f5"/><rect x="185" y="474" width="195" height="15" rx="7" fill="#7c61dc"/><text x="520" y="487">— giờ</text>
+    <text x="60" y="548">Phòng Mai</text><rect x="185" y="530" width="315" height="15" rx="7" fill="#edf0f5"/><rect x="185" y="530" width="84" height="15" rx="7" fill="#19a889"/><text x="520" y="543">— giờ</text>
+  </g>
+  <rect x="610" y="322" width="554" height="390" rx="12" fill="#fff" stroke="#e1e6ef"/>
+  <text x="634" y="360" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#182a42">Lịch sắp tới</text>
+  <text x="634" y="385" font-family="Arial,sans-serif" font-size="13" fill="#7b8797">Các cuộc họp gần nhất</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="634" y="410" width="5" height="64" rx="3" fill="#4968ed"/>
+    <text x="656" y="435" font-size="15" font-weight="700" fill="#24364d">Tên cuộc họp</text><text x="656" y="457" font-size="13" fill="#66758a">Giờ · tên phòng</text>
+    <line x1="634" y1="490" x2="1140" y2="490" stroke="#eef0f4"/>
+    <rect x="634" y="508" width="5" height="64" rx="3" fill="#7c61dc"/>
+    <text x="656" y="533" font-size="15" font-weight="700" fill="#24364d">Tên cuộc họp</text><text x="656" y="555" font-size="13" fill="#66758a">Giờ · tên phòng</text>
+    <line x1="634" y1="588" x2="1140" y2="588" stroke="#eef0f4"/>
+    <rect x="634" y="606" width="5" height="64" rx="3" fill="#19a889"/>
+    <text x="656" y="631" font-size="15" font-weight="700" fill="#24364d">Tên cuộc họp</text><text x="656" y="653" font-size="13" fill="#66758a">Ngày và giờ · tên phòng</text>
+  </g>
+</svg>

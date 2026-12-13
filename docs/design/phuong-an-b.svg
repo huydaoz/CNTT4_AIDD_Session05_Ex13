@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f5f7fb"/>
+  <rect width="1200" height="68" fill="#fff"/>
+  <text x="36" y="43" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#14253d">Đặt Phòng Họp</text>
+  <text x="36" y="124" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#14253d">Lịch tuần</text>
+  <text x="36" y="154" font-family="Arial,sans-serif" font-size="15" fill="#6a778b">So sánh các khung giờ trống theo phòng</text>
+  <rect x="36" y="184" width="1128" height="528" rx="12" fill="#fff" stroke="#e1e6ef"/>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#304259">
+    <rect x="36" y="184" width="1128" height="64" rx="12" fill="#f9fafc"/>
+    <text x="62" y="222" font-weight="700">Phòng / ngày</text>
+    <text x="270" y="222">Thứ Hai</text><text x="396" y="222">Thứ Ba</text><text x="522" y="222">Thứ Tư</text><text x="648" y="222">Thứ Năm</text><text x="774" y="222">Thứ Sáu</text><text x="900" y="222">Thứ Bảy</text><text x="1026" y="222">Chủ Nhật</text>
+    <line x1="36" y1="248" x2="1164" y2="248" stroke="#e8ebf1"/>
+    <text x="62" y="307" font-weight="700">Phòng Sen</text><text x="62" y="329" fill="#79869a">6 chỗ</text>
+    <rect x="254" y="275" width="100" height="40" rx="7" fill="#dfe7ff"/><text x="266" y="300" fill="#315ce8">09:00–10:00</text>
+    <rect x="506" y="275" width="100" height="40" rx="7" fill="#dfe7ff"/><text x="518" y="300" fill="#315ce8">13:00–14:00</text>
+    <line x1="36" y1="358" x2="1164" y2="358" stroke="#e8ebf1"/>
+    <text x="62" y="417" font-weight="700">Phòng Trúc</text><text x="62" y="439" fill="#79869a">10 chỗ</text>
+    <rect x="380" y="385" width="100" height="40" rx="7" fill="#e9e1ff"/><text x="392" y="410" fill="#744cc4">10:00–11:30</text>
+    <rect x="758" y="385" width="100" height="40" rx="7" fill="#e9e1ff"/><text x="770" y="410" fill="#744cc4">14:00–15:00</text>
+    <line x1="36" y1="468" x2="1164" y2="468" stroke="#e8ebf1"/>
+    <text x="62" y="527" font-weight="700">Phòng Mai</text><text x="62" y="549" fill="#79869a">20 chỗ</text>
+    <rect x="632" y="495" width="100" height="40" rx="7" fill="#d9f4ec"/><text x="644" y="520" fill="#13785e">08:30–09:30</text>
+    <line x1="36" y1="578" x2="1164" y2="578" stroke="#e8ebf1"/>
+    <text x="62" y="637" font-weight="700">Phòng Đào tạo</text><text x="62" y="659" fill="#79869a">30 chỗ</text>
+    <rect x="884" y="605" width="100" height="40" rx="7" fill="#ffe6d8"/><text x="896" y="630" fill="#b85d28">13:00–16:00</text>
+  </g>
+  <g stroke="#edf0f4"><line x1="236" y1="248" x2="236" y2="712"/><line x1="362" y1="248" x2="362" y2="712"/><line x1="488" y1="248" x2="488" y2="712"/><line x1="614" y1="248" x2="614" y2="712"/><line x1="740" y1="248" x2="740" y2="712"/><line x1="866" y1="248" x2="866" y2="712"/><line x1="992" y1="248" x2="992" y2="712"/><line x1="1118" y1="248" x2="1118" y2="712"/></g>
+</svg>
